@@ -1,0 +1,26 @@
+{
+  "stock": [
+    {
+      "site": "North Hub",
+      "supply": "Water cases",
+      "units": 24
+    },
+    {
+      "site": "South Hub",
+      "supply": "Blankets",
+      "units": 12
+    }
+  ],
+  "needs": [
+    {
+      "site": "North Hub",
+      "supply": "Water cases",
+      "units": 30
+    },
+    {
+      "site": "South Hub",
+      "supply": "Blankets",
+      "units": 8
+    }
+  ]
+}
